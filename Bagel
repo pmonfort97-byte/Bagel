@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Play Roblox on GitHub</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            background-color: #f0f0f0;
+            margin: 0;
+            padding: 20px;
+        }
+        h1 {
+            color: #00ff00;
+        }
+        button {
+            background-color: #4CAF50;
+            border: none;
+            color: white;
+            padding: 15px 32px;
+            text-align: center;
+            text-decoration: none;
+            display: inline-block;
+            font-size: 16px;
+            margin: 4px 2px;
+            cursor: pointer;
+            border-radius: 8px;
+        }
+        button:hover {
+            background-color: #45a049;
+        }
+    </style>
+</head>
+<body>
+    <h1>Welcome to Roblox Player!</h1>
+    <p>Click the button below to launch and play Roblox. This will open Roblox in a new tab.</p>
+    <br>
+    <a href="https://www.roblox.com/games/920587237/Adopt-Me" target="_blank">
+        <button>Play Adopt Me! (Popular Roblox Game)</button>
+    </a>
+    <p>To host this on GitHub Pages:</p>
+    <ol>
+        <li>Create a new repository on GitHub (e.g., roblox-player).</li>
+        <li>Upload this file as index.html.</li>
+        <li>Go to Settings > Pages > Source: Deploy from a branch > main > Save.</li>
+        <li>Access at https://yourusername.github.io/roblox-player</li>
+    </ol>
+</body>
+</html>
